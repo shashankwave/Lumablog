@@ -1,0 +1,300 @@
+/*
+ * LumaBlog Editor Styles
+ * Styles for WordPress Block Editor to match frontend design
+ */
+
+/* Import theme styles */
+@import url("../../style.css");
+
+/* Editor specific adjustments */
+.editor-styles-wrapper {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-relaxed);
+    color: var(--color-text-primary);
+    max-width: var(--content-width);
+}
+
+/* Block Editor Typography */
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    line-height: var(--line-height-tight);
+    color: var(--color-primary);
+}
+
+.editor-styles-wrapper h1 { font-size: var(--font-size-4xl); }
+.editor-styles-wrapper h2 { font-size: var(--font-size-3xl); }
+.editor-styles-wrapper h3 { font-size: var(--font-size-2xl); }
+.editor-styles-wrapper h4 { font-size: var(--font-size-xl); }
+.editor-styles-wrapper h5 { font-size: var(--font-size-lg); }
+.editor-styles-wrapper h6 { font-size: var(--font-size-base); }
+
+.editor-styles-wrapper p {
+    margin-bottom: var(--space-6);
+    max-width: 65ch;
+}
+
+.editor-styles-wrapper a {
+    color: var(--color-secondary);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+.editor-styles-wrapper a:hover {
+    color: var(--color-primary);
+    text-decoration-thickness: 2px;
+}
+
+/* Block Styles */
+.editor-styles-wrapper .wp-block-quote {
+    border-left: 4px solid var(--color-secondary);
+    padding-left: var(--space-6);
+    font-style: italic;
+    margin: var(--space-8) 0;
+    font-size: var(--font-size-lg);
+}
+
+.editor-styles-wrapper .wp-block-quote cite {
+    font-style: normal;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.editor-styles-wrapper .wp-block-pullquote {
+    border-top: 4px solid var(--color-secondary);
+    border-bottom: 4px solid var(--color-secondary);
+    padding: var(--space-8) 0;
+    text-align: center;
+}
+
+.editor-styles-wrapper .wp-block-code {
+    background: var(--color-background-secondary);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    font-family: var(--font-monospace);
+    font-size: var(--font-size-sm);
+    overflow-x: auto;
+}
+
+.editor-styles-wrapper .wp-block-preformatted {
+    background: var(--color-background-secondary);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    font-family: var(--font-monospace);
+    font-size: var(--font-size-sm);
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+
+.editor-styles-wrapper .wp-block-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.editor-styles-wrapper .wp-block-table th,
+.editor-styles-wrapper .wp-block-table td {
+    border: 1px solid var(--color-border);
+    padding: var(--space-3) var(--space-4);
+    text-align: left;
+}
+
+.editor-styles-wrapper .wp-block-table th {
+    background: var(--color-background-secondary);
+    font-weight: 600;
+}
+
+.editor-styles-wrapper .wp-block-table.is-style-stripes tbody tr:nth-child(odd) {
+    background: var(--color-background-secondary);
+}
+
+/* Button Styles */
+.editor-styles-wrapper .wp-block-button .wp-block-button__link {
+    background: var(--color-secondary);
+    color: white;
+    border-radius: var(--radius-md);
+    padding: var(--space-3) var(--space-6);
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: var(--transition-normal);
+}
+
+.editor-styles-wrapper .wp-block-button .wp-block-button__link:hover {
+    background: var(--color-primary);
+    color: white;
+}
+
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link {
+    background: transparent;
+    color: var(--color-secondary);
+    border: 2px solid var(--color-secondary);
+}
+
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link:hover {
+    background: var(--color-secondary);
+    color: white;
+}
+
+/* Image Styles */
+.editor-styles-wrapper .wp-block-image {
+    margin: var(--space-8) 0;
+}
+
+.editor-styles-wrapper .wp-block-image img {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.editor-styles-wrapper .wp-block-image figcaption {
+    margin-top: var(--space-3);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    text-align: center;
+    font-style: italic;
+}
+
+/* Gallery Styles */
+.editor-styles-wrapper .wp-block-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-4);
+}
+
+.editor-styles-wrapper .wp-block-gallery .wp-block-image {
+    margin: 0;
+}
+
+/* List Styles */
+.editor-styles-wrapper ul,
+.editor-styles-wrapper ol {
+    padding-left: var(--space-6);
+    margin-bottom: var(--space-6);
+}
+
+.editor-styles-wrapper li {
+    margin-bottom: var(--space-2);
+}
+
+.editor-styles-wrapper li::marker {
+    color: var(--color-secondary);
+}
+
+/* Separator Styles */
+.editor-styles-wrapper .wp-block-separator {
+    border: none;
+    border-top: 2px solid var(--color-border);
+    margin: var(--space-12) auto;
+    width: 100px;
+}
+
+.editor-styles-wrapper .wp-block-separator.is-style-wide {
+    width: 100%;
+}
+
+.editor-styles-wrapper .wp-block-separator.is-style-dots {
+    border: none;
+    text-align: center;
+    line-height: 1;
+    height: auto;
+}
+
+.editor-styles-wrapper .wp-block-separator.is-style-dots::before {
+    content: "···";
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-xl);
+    letter-spacing: 2em;
+    padding-left: 2em;
+}
+
+/* Spacer Block */
+.editor-styles-wrapper .wp-block-spacer {
+    clear: both;
+}
+
+/* Columns */
+.editor-styles-wrapper .wp-block-columns {
+    display: grid;
+    gap: var(--space-8);
+}
+
+.editor-styles-wrapper .wp-block-columns.has-2-columns {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.editor-styles-wrapper .wp-block-columns.has-3-columns {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.editor-styles-wrapper .wp-block-columns.has-4-columns {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 768px) {
+    .editor-styles-wrapper .wp-block-columns {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Group Block */
+.editor-styles-wrapper .wp-block-group {
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+}
+
+.editor-styles-wrapper .wp-block-group.has-background {
+    padding: var(--space-8);
+}
+
+/* Cover Block */
+.editor-styles-wrapper .wp-block-cover {
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.editor-styles-wrapper .wp-block-cover .wp-block-cover__inner-container {
+    padding: var(--space-8);
+}
+
+/* Media & Text */
+.editor-styles-wrapper .wp-block-media-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+    align-items: center;
+}
+
+.editor-styles-wrapper .wp-block-media-text.has-media-on-the-right {
+    grid-template-columns: 1fr 1fr;
+}
+
+.editor-styles-wrapper .wp-block-media-text.has-media-on-the-right .wp-block-media-text__media {
+    order: 2;
+}
+
+@media (max-width: 768px) {
+    .editor-styles-wrapper .wp-block-media-text {
+        grid-template-columns: 1fr;
+    }
+    
+    .editor-styles-wrapper .wp-block-media-text.has-media-on-the-right .wp-block-media-text__media {
+        order: 0;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .editor-styles-wrapper {
+        font-size: var(--font-size-base);
+    }
+    
+    .editor-styles-wrapper h1 { font-size: var(--font-size-3xl); }
+    .editor-styles-wrapper h2 { font-size: var(--font-size-2xl); }
+    .editor-styles-wrapper h3 { font-size: var(--font-size-xl); }
+}
